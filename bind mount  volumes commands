@@ -1,0 +1,28 @@
+    sudo su
+    git clone https://github.com/Yamini-devisetti/ecomm.git
+once we cloe this URL if no there is no git installed then we should use below commands
+                           sudo yum update -y
+                          sudo yum install git -y
+   git clone https://github.com/Yamini-devisetti/ecomm.git
+  108  ls
+we get the ecomm folder
+                       cd ecomm
+  111  ls
+  112  pwd
+  docker run -d -P --name myweb1 -v /home/ec2-user/ecomm:/usr/local/apache2/htdocs httpd
+Above command is used to create and run the container and aslo map to the volume
+  115  docker ps -a --latest
+  116  ls
+  117  docker exec -it myweb1 bash
+To go to the directory of the container(usr/local/apache2/htdocs). This directory we get it from the official website of the docker hub
+ls
+cd htdocs
+we get all the folders from container to the directory
+
+  118  docker ps
+  119  docker ps -a
+  now publi IPV4:port 
+we get the webpage
+
+  126  docker ps -a
+  127  history
