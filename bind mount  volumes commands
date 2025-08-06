@@ -21,6 +21,11 @@ we get all the folders from container to the directory
 
   118  docker ps
   119  docker ps -a
+
+
+If we change any changes in the github code then we need to use 
+git pull origin branchname
+
   now publi IPV4:port 
 we get the webpage
 
